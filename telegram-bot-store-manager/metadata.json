@@ -1,0 +1,6 @@
+{
+  "name": "Telegram Bot Store Manager",
+  "description": "A full-stack application to manage a Telegram bot store, viewing orders and products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
